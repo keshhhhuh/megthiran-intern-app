@@ -1,0 +1,25 @@
+{
+    "expo":  {
+                 "name":  "Megthiran Intern",
+                 "slug":  "megthiran-intern-app",
+                 "version":  "1.0.0",
+                 "orientation":  "portrait",
+                 "android":  {
+                                 "package":  "com.megthiran.intern"
+                             },
+                 "ios":  {
+                             "bundleIdentifier":  "com.megthiran.intern"
+                         },
+                 "plugins":  [
+                                 "expo-notifications"
+                             ],
+                 "extra":  {
+                               "eas":  {
+                                           "projectId":  "6c96b0c6-231f-406b-8c7c-9ca730c02f79"
+                                       }
+                           },
+                 "splash":  {
+                                "backgroundColor":  "#ffffff"
+                            }
+             }
+}
